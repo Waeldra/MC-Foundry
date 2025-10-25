@@ -1,2 +1,2 @@
 # MC-Foundry
-Minecraft server creator
+Minecraft server creator web app front
