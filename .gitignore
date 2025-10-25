@@ -1,0 +1,35 @@
+# Temporary and build files
+/tmp
+/out-tsc
+
+# Node.js dependencies and logs
+/node_modules
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# PnP (Yarn Plug’n’Play)
+.pnp
+.pnp.js
+
+# IDE / Editor settings
+.vscode/
+.idea/
+
+# SSH keys and secrets (IMPORTANT)
+.ssh/
+*.pem
+*.key
+*.ppk
+id_rsa
+id_rsa.pub
+id_ed25519
+id_ed25519.pub
+ssh
+ssh.pub
+
+# Environment and credentials
+.env
+.env.*
+*.log
+*.cache
